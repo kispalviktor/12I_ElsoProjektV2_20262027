@@ -34,7 +34,7 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void btnHozzaad_Click(object sender, EventArgs e)
         {
-            if (txtbxNev.Text == "" || txtbxTelefon.Text == "" || txtbxEmail.Text == "")
+            if (txtbxNevHozzaadas.Text == "" || txtbxTelefonHozzaadas.Text == "" || txtbxEmailHozzaadas.Text == "")
             {
                 MessageBox.Show("Kérem töltse ki az összes mezőt");
             }
@@ -42,9 +42,9 @@ namespace _12I_ElsoProjektV2_20262027
             {
                 Guests v = new Guests();
                 v.id = guests.Count + 1;
-                v.nev = txtbxNev.Text;
-                v.telefon = txtbxTelefon.Text;
-                v.email = txtbxEmail.Text;
+                v.nev = txtbxNevHozzaadas.Text;
+                v.telefon = txtbxTelefonHozzaadas.Text;
+                v.email = txtbxEmailHozzaadas.Text;
                 guests.Add(v);
                 StreamWriter sw = new StreamWriter("vendegek.csv", true);
                 sw.WriteLine(v.ToString());
@@ -70,6 +70,62 @@ namespace _12I_ElsoProjektV2_20262027
 
             dataGridView1.DataSource = guests;
             dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridView1.ReadOnly = true;
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
+
+        private void txtBxNevKereses_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnKereses_Click(object sender, EventArgs e)
+        {
+            BindingList<Guests> talalatok = new BindingList<Guests>();
+            foreach (Guests v in guests)
+            {
+                if (v.nev == txtBxNevKereses.Text)
+                {
+                    talalatok.Add(v);
+                }
+
+                if (v.telefon == txtbxTelefonKereses.Text)
+                {
+                    talalatok.Add(v);
+                }
+
+                if (v.email == txtbxEmailKereses.Text)
+                {
+                    talalatok.Add(v);
+                }
+            }
+
+            if (talalatok.Count == 0)
+            {
+                MessageBox.Show("Nem található ilyen vendég.");
+            }
+
+            dataGridView1.DataSource = talalatok;
+        }
+
+        private void btnVisszaAFooldalra_Click(object sender, EventArgs e)
+        {
+            new Form1().Show();
+            this.Close();
+        }
+
+        private void btnVendegTorlese_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnVendegModositasa_Click(object sender, EventArgs e)
+        {
+            dataGridView1.ReadOnly = false;
         }
     }
 }

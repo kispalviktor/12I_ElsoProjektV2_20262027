@@ -1,0 +1,101 @@
+﻿szobaszam;tipus;ferohely;ar;felszereltseg;aktiv
+101;Lakosztály;4;55000;TV, WiFi;False
+102;Lakosztály;4;57000;TV, WiFi, klíma;True
+103;Kétágyas;2;25000;TV, WiFi;True
+104;Lakosztály;4;60000;TV, WiFi;True
+105;Családi;4;45000;TV, WiFi;True
+106;Egyágyas;1;15000;TV, WiFi, klíma;True
+107;Kétágyas;2;28000;TV, WiFi;True
+108;Családi;4;43000;TV, WiFi, klíma, erkély;True
+109;Kétágyas;2;27000;TV, WiFi, minibár;True
+110;Egyágyas;1;21000;TV, WiFi, klíma;True
+111;Lakosztály;4;58000;TV, WiFi, minibár;True
+112;Franciaágyas;2;29000;TV, WiFi, klíma;False
+113;Franciaágyas;2;28000;TV, WiFi;True
+114;Háromágyas;3;33000;TV, WiFi, minibár;True
+115;Franciaágyas;2;32000;TV, WiFi, minibár;True
+116;Egyágyas;1;20000;TV, WiFi, klíma, erkély;True
+117;Családi;4;42000;TV, WiFi, klíma, erkély;True
+118;Egyágyas;1;19000;TV, WiFi, minibár;True
+119;Lakosztály;4;59000;TV, WiFi, minibár;True
+120;Családi;4;43000;TV, WiFi;True
+201;Egyágyas;1;20000;TV, WiFi, klíma;True
+202;Franciaágyas;2;28000;TV, WiFi, klíma;True
+203;Egyágyas;1;18000;TV, WiFi, minibár;False
+204;Háromágyas;3;38000;TV, WiFi, minibár;True
+205;Kétágyas;2;26000;TV, WiFi, minibár;True
+206;Kétágyas;2;29000;TV, WiFi, minibár;True
+207;Lakosztály;4;60000;TV, WiFi;True
+208;Családi;4;47000;TV, WiFi, klíma;True
+209;Családi;4;47000;TV, WiFi, klíma;True
+210;Kétágyas;2;27000;TV, WiFi, klíma, erkély;True
+211;Franciaágyas;2;33000;TV, WiFi, klíma;True
+212;Lakosztály;4;57000;TV, WiFi;True
+213;Kétágyas;2;30000;TV, WiFi;True
+214;Franciaágyas;2;31000;TV, WiFi, minibár;False
+215;Egyágyas;1;16000;TV, WiFi, minibár;True
+216;Kétágyas;2;29000;TV, WiFi, klíma, erkély;True
+217;Háromágyas;3;38000;TV, WiFi, klíma, erkély;True
+218;Kétágyas;2;26000;TV, WiFi, klíma;True
+219;Kétágyas;2;29000;TV, WiFi, minibár;True
+220;Lakosztály;4;59000;TV, WiFi, klíma, erkély;True
+301;Családi;4;45000;TV, WiFi, minibár;True
+302;Kétágyas;2;25000;TV, WiFi, klíma, erkély;True
+303;Egyágyas;1;21000;TV, WiFi;True
+304;Egyágyas;1;16000;TV, WiFi, klíma;True
+305;Lakosztály;4;58000;TV, WiFi;False
+306;Háromágyas;3;36000;TV, WiFi, klíma, erkély;True
+307;Családi;4;44000;TV, WiFi;True
+308;Lakosztály;4;60000;TV, WiFi;True
+309;Lakosztály;4;59000;TV, WiFi, minibár;True
+310;Lakosztály;4;57000;TV, WiFi;True
+311;Franciaágyas;2;31000;TV, WiFi, klíma;True
+312;Háromágyas;3;33000;TV, WiFi, minibár;True
+313;Családi;4;48000;TV, WiFi, klíma;True
+314;Családi;4;42000;TV, WiFi, minibár;True
+315;Lakosztály;4;59000;TV, WiFi, klíma;True
+316;Kétágyas;2;26000;TV, WiFi, klíma;False
+317;Családi;4;48000;TV, WiFi;True
+318;Családi;4;44000;TV, WiFi, klíma, erkély;True
+319;Egyágyas;1;15000;TV, WiFi, minibár;True
+320;Franciaágyas;2;29000;TV, WiFi;True
+401;Kétágyas;2;28000;TV, WiFi;True
+402;Egyágyas;1;20000;TV, WiFi, klíma, erkély;True
+403;Egyágyas;1;21000;TV, WiFi, klíma;True
+404;Kétágyas;2;29000;TV, WiFi, klíma, erkély;True
+405;Családi;4;43000;TV, WiFi, minibár;True
+406;Családi;4;48000;TV, WiFi, klíma, erkély;True
+407;Kétágyas;2;28000;TV, WiFi, klíma;False
+408;Lakosztály;4;57000;TV, WiFi, klíma, erkély;True
+409;Lakosztály;4;60000;TV, WiFi, minibár;True
+410;Háromágyas;3;37000;TV, WiFi, klíma, erkély;True
+411;Egyágyas;1;16000;TV, WiFi, klíma;True
+412;Egyágyas;1;17000;TV, WiFi;True
+413;Családi;4;46000;TV, WiFi, klíma;True
+414;Családi;4;43000;TV, WiFi;True
+415;Egyágyas;1;20000;TV, WiFi;True
+416;Kétágyas;2;24000;TV, WiFi;True
+417;Franciaágyas;2;28000;TV, WiFi, klíma;True
+418;Franciaágyas;2;33000;TV, WiFi, klíma, erkély;False
+419;Kétágyas;2;28000;TV, WiFi, klíma;True
+420;Lakosztály;4;59000;TV, WiFi, klíma, erkély;True
+501;Kétágyas;2;30000;TV, WiFi, klíma, erkély;True
+502;Háromágyas;3;34000;TV, WiFi;True
+503;Egyágyas;1;20000;TV, WiFi, klíma, erkély;True
+504;Franciaágyas;2;31000;TV, WiFi, klíma, erkély;True
+505;Háromágyas;3;39000;TV, WiFi;True
+506;Lakosztály;4;60000;TV, WiFi;True
+507;Egyágyas;1;18000;TV, WiFi, minibár;True
+508;Egyágyas;1;16000;TV, WiFi, klíma;True
+509;Kétágyas;2;28000;TV, WiFi, klíma, erkély;False
+510;Kétágyas;2;27000;TV, WiFi, klíma;True
+511;Franciaágyas;2;31000;TV, WiFi, klíma;True
+512;Egyágyas;1;18000;TV, WiFi;True
+513;Egyágyas;1;20000;TV, WiFi;True
+514;Egyágyas;1;21000;TV, WiFi, klíma;True
+515;Kétágyas;2;27000;TV, WiFi, klíma, erkély;True
+516;Háromágyas;3;34000;TV, WiFi, klíma, erkély;True
+517;Egyágyas;1;16000;TV, WiFi, klíma, erkély;True
+518;Egyágyas;1;18000;TV, WiFi, minibár;True
+519;Háromágyas;3;35000;TV, WiFi, klíma, erkély;True
+520;Lakosztály;4;60000;TV, WiFi, klíma, erkély;False

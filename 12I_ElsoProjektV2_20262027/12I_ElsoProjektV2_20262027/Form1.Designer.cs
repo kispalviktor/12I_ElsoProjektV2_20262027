@@ -139,8 +139,8 @@
             this.Controls.Add(this.btnFoglalasok);
             this.Controls.Add(this.btnVendegek);
             this.Controls.Add(this.btnSzobak);
-            this.Name = "Form1";
-            this.Text = "Form1";
+            this.Name = "Szállodai Foglaláskezelő : Főmenü";
+            this.Text = "Szállodai Foglaláskezelő : Főmenü";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

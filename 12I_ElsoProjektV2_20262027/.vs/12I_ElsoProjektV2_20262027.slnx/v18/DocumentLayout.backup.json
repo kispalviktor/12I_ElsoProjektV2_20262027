@@ -1,25 +1,33 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\",
+  "WorkspaceRootPath": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\kispalviktor\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\gigabyte gaming\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\kispalviktor\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\kispalviktor\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\guest.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\gigabyte gaming\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\guest.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\guest.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\gigabyte gaming\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\guest.csv||{8B382828-6202-11D1-8870-0000F87579D2}",
       "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\guest.csv||{8B382828-6202-11D1-8870-0000F87579D2}"
     }
   ],
@@ -34,38 +42,39 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Guest.cs",
-              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
-              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Guest.cs",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs*",
-              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Guest.cs*",
-              "ViewState": "AgIAAA8AAAAAAAAAAAA1wCoAAAAmAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.Designer.cs",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Form1.Designer.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAowIwAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T12:19:23.564Z",
+              "WhenOpened": "2026-11-29T15:57:02.495Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Guest.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
-              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Guest.cs",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs [Design]*",
-              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Guest.cs [Design]*",
+              "Title": "Guest.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.Designer.cs",
+              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Guest.Designer.cs",
+              "ToolTip": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.Designer.cs",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Guest.Designer.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAowIAAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T07:10:44.871Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-11-29T15:56:19.967Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs",
               "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Form1.cs",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs*",
-              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Form1.cs*",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAgwB8AAAAMAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Form1.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwBUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T12:19:20.837Z",
               "EditorCaption": ""
@@ -73,22 +82,47 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
+              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Guest.cs",
+              "ToolTip": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Guest.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAqwEcAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T12:19:23.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Guest.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
+              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Guest.cs",
+              "ToolTip": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs [Design]",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Guest.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T07:10:44.871Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs",
               "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Form1.cs",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs [Design]*",
-              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Form1.cs [Design]*",
+              "ToolTip": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs [Design]",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-24T06:52:00.782Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Guest.csv",
-              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.csv",
+              "DocumentMoniker": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.csv",
               "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Guest.csv",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.csv",
+              "ToolTip": "C:\\Users\\GIGABYTE GAMING\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.csv",
               "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Guest.csv",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002120|",

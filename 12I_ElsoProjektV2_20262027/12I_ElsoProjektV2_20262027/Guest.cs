@@ -32,26 +32,6 @@ namespace _12I_ElsoProjektV2_20262027
             InitializeComponent();
         }
 
-        private void btnHozzaad_Click(object sender, EventArgs e)
-        {
-            if (txtbxNevHozzaadas.Text == "" || txtbxTelefonHozzaadas.Text == "" || txtbxEmailHozzaadas.Text == "")
-            {
-                MessageBox.Show("Kérem töltse ki az összes mezőt");
-            }
-            else
-            {
-                Guests v = new Guests();
-                v.id = guests.Count + 1;
-                v.nev = txtbxNevHozzaadas.Text;
-                v.telefon = txtbxTelefonHozzaadas.Text;
-                v.email = txtbxEmailHozzaadas.Text;
-                guests.Add(v);
-                StreamWriter sw = new StreamWriter("vendegek.csv", true);
-                sw.WriteLine(v.ToString());
-                sw.Close();
-            }
-        }
-
         private BindingList<Guests> guests = new BindingList<Guests>();
 
         private void Guest_Load(object sender, EventArgs e)
@@ -75,12 +55,14 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
         {
+            if (e.RowIndex < 0) return;
 
-        }
+            Guests kijelolt = dataGridView1.Rows[e.RowIndex].DataBoundItem as Guests;
+            if (kijelolt == null) return;
 
-        private void txtBxNevKereses_TextChanged(object sender, EventArgs e)
-        {
-
+            txtbxNev.Text = kijelolt.nev;
+            txtbxTelefon.Text = kijelolt.telefon;
+            txtbxEmail.Text = kijelolt.email;
         }
 
         private void btnKereses_Click(object sender, EventArgs e)
@@ -88,17 +70,7 @@ namespace _12I_ElsoProjektV2_20262027
             BindingList<Guests> talalatok = new BindingList<Guests>();
             foreach (Guests v in guests)
             {
-                if (v.nev == txtBxNevKereses.Text)
-                {
-                    talalatok.Add(v);
-                }
-
-                if (v.telefon == txtbxTelefonKereses.Text)
-                {
-                    talalatok.Add(v);
-                }
-
-                if (v.email == txtbxEmailKereses.Text)
+                if (txtbxKereses.Text == v.nev || txtbxKereses.Text == v.telefon || txtbxKereses.Text == v.email)
                 {
                     talalatok.Add(v);
                 }
@@ -114,8 +86,29 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void btnVisszaAFooldalra_Click(object sender, EventArgs e)
         {
-            new Form1().Show();
             this.Close();
+        }
+
+        private void btnVendegHozzaadas_Click(object sender, EventArgs e)
+        {
+            if (txtbxNev.Text == "" || txtbxTelefon.Text == "" || txtbxEmail.Text == "")
+            {
+                MessageBox.Show("Kérem töltse ki az összes mezőt");
+            }
+            else
+            {
+                Guests v = new Guests();
+                v.id = guests.Count + 1;
+                v.nev = txtbxNev.Text;
+                v.telefon = txtbxTelefon.Text;
+                v.email = txtbxEmail.Text;
+                guests.Add(v);
+                StreamWriter sw = new StreamWriter("vendegek.csv", true);
+                sw.WriteLine(v.ToString());
+                sw.Close();
+
+                MessageBox.Show($"Vendég sikeresen hozzáadva!");
+            }
         }
 
         private void btnVendegTorlese_Click(object sender, EventArgs e)
@@ -125,7 +118,10 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void btnVendegModositasa_Click(object sender, EventArgs e)
         {
-            dataGridView1.ReadOnly = false;
+            if (txtbxNev.Text == "" || txtbxTelefon.Text == "" || txtbxEmail.Text == "")
+            {
+                MessageBox.Show("Kérem töltse ki az összes mezőt");
+            }
         }
     }
 }

@@ -30,19 +30,16 @@ namespace _12I_ElsoProjektV2_20262027
         private void btnSzobak_Click(object sender, EventArgs e)
         {
             new Room().Show();
-            this.Hide();
         }
 
         private void btnVendegek_Click(object sender, EventArgs e)
         {
             new Guest().Show();
-            this.Hide();
         }
 
         private void btnFoglalasok_Click(object sender, EventArgs e)
         {
             new Booking().Show();
-            this.Hide();
         }
     }
 }

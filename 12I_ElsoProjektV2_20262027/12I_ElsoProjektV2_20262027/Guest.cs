@@ -113,7 +113,10 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void btnVendegTorlese_Click(object sender, EventArgs e)
         {
+            if (txtbxNev.Text == "" || txtbxTelefon.Text == "" || txtbxEmail.Text == "")
+            {
 
+            }
         }
 
         private void btnVendegModositasa_Click(object sender, EventArgs e)

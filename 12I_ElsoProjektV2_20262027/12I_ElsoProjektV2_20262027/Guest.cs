@@ -9,6 +9,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using static _12I_ElsoProjektV2_20262027.Guest;
+using static _12I_ElsoProjektV2_20262027.Room;
 
 namespace _12I_ElsoProjektV2_20262027
 {
@@ -51,6 +52,20 @@ namespace _12I_ElsoProjektV2_20262027
             dataGridView1.DataSource = guests;
             dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridView1.ReadOnly = true;
+        }
+
+        private void Mentes()
+        {
+            StreamWriter sw = new StreamWriter("Guest.csv");
+
+            sw.WriteLine("id;nev;telefonszam;email");
+
+            foreach (Guests g in guests)
+            {
+                sw.WriteLine(g.ToString());
+            }
+
+            sw.Close();
         }
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
@@ -108,6 +123,8 @@ namespace _12I_ElsoProjektV2_20262027
                 sw.Close();
 
                 MessageBox.Show($"Vendég sikeresen hozzáadva!");
+
+                Mentes();
             }
         }
 

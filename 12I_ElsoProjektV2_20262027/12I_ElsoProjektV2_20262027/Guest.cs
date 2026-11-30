@@ -94,9 +94,14 @@ namespace _12I_ElsoProjektV2_20262027
             if (talalatok.Count == 0)
             {
                 MessageBox.Show("Nem található ilyen vendég.");
+                dataGridView1.DataSource = guests;
+                dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+                dataGridView1.ReadOnly = true;
             }
-
-            dataGridView1.DataSource = talalatok;
+            else
+            {
+                dataGridView1.DataSource = talalatok;
+            }
         }
 
         private void btnVisszaAFooldalra_Click(object sender, EventArgs e)
@@ -151,10 +156,54 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void btnVendegModositasa_Click(object sender, EventArgs e)
         {
-            if (txtbxNev.Text == "" || txtbxTelefon.Text == "" || txtbxEmail.Text == "")
+            if (dataGridView1.CurrentRow == null)
             {
-                MessageBox.Show("Kérem töltse ki az összes mezőt");
+                MessageBox.Show("Válasszon ki egy szobát.");
+                return;
             }
+
+            Guests v = (Guests)dataGridView1.CurrentRow.DataBoundItem;
+            Guests uj = Adatok();
+
+            if (uj == null)
+            {
+                return;
+            }
+
+            v.nev = uj.nev;
+            v.telefon = uj.telefon;
+            v.email = uj.email;
+
+            Mentes();
+
+            dataGridView1.DataSource = guests;
+            guests.ResetBindings();
+
+            MessageBox.Show("Vendég módosítva.");
+        }
+
+        private Guests Adatok()
+        {
+            string nev;
+            string telefon;
+            string email;
+
+            if (txtbxNev.Text.Contains(";") ||
+                txtbxTelefon.Text.Contains(";") ||
+                txtbxEmail.Text.Contains(";"))
+            {
+                MessageBox.Show("Pontosvessző nem használható.");
+                return null;
+            }
+
+            Guests v = new Guests();
+
+            v.id = guests.Count + 1;
+            v.nev = txtbxNev.Text;
+            v.telefon = txtbxTelefon.Text;
+            v.email = txtbxEmail.Text;
+
+            return v;
         }
     }
 }

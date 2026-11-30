@@ -130,9 +130,22 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void btnVendegTorlese_Click(object sender, EventArgs e)
         {
-            if (txtbxNev.Text == "" || txtbxTelefon.Text == "" || txtbxEmail.Text == "")
+            if (dataGridView1.CurrentRow != null)
             {
+                Guests v = (Guests)dataGridView1.CurrentRow.DataBoundItem;
 
+                if (MessageBox.Show("Biztosan törli ezt a vendéget?",
+                    "Törlés", MessageBoxButtons.YesNo) == DialogResult.Yes)
+                {
+                    guests.Remove(v);
+                    Mentes();
+
+                    dataGridView1.DataSource = guests;
+                }
+            }
+            else
+            {
+                MessageBox.Show("Válasszon ki egy vendéget.");
             }
         }
 

@@ -45,6 +45,7 @@
             this.btnVisszaAFooldalra = new System.Windows.Forms.Button();
             this.btnVendegHozzaadas = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
+            this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
@@ -242,6 +243,7 @@
             // 
             this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(64)))), ((int)(((byte)(0)))));
             this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.panel1.Controls.Add(this.flowLayoutPanel1);
             this.panel1.Controls.Add(this.lblVendegKereses);
             this.panel1.Controls.Add(this.txtbxKereses);
             this.panel1.Controls.Add(this.label6);
@@ -250,6 +252,13 @@
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(251, 154);
             this.panel1.TabIndex = 21;
+            // 
+            // flowLayoutPanel1
+            // 
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(125, 26);
+            this.flowLayoutPanel1.Name = "flowLayoutPanel1";
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(8, 8);
+            this.flowLayoutPanel1.TabIndex = 17;
             // 
             // Guest
             // 
@@ -302,5 +311,6 @@
         private System.Windows.Forms.Button btnVisszaAFooldalra;
         private System.Windows.Forms.Button btnVendegHozzaadas;
         private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
     }
 }

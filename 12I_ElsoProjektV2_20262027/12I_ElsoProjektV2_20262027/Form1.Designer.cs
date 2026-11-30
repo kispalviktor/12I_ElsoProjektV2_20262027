@@ -117,6 +117,7 @@
             this.btnStatisztikak.TabIndex = 5;
             this.btnStatisztikak.Text = "Statisztikák";
             this.btnStatisztikak.UseVisualStyleBackColor = false;
+            this.btnStatisztikak.Click += new System.EventHandler(this.btnStatisztikak_Click);
             // 
             // panel1
             // 
@@ -139,7 +140,7 @@
             this.Controls.Add(this.btnFoglalasok);
             this.Controls.Add(this.btnVendegek);
             this.Controls.Add(this.btnSzobak);
-            this.Name = "Szállodai Foglaláskezelő : Főmenü";
+            this.Name = "Form1";
             this.Text = "Szállodai Foglaláskezelő : Főmenü";
             this.Load += new System.EventHandler(this.Form1_Load);
             this.panel1.ResumeLayout(false);

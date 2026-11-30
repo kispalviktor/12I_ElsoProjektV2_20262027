@@ -1,6 +1,5 @@
 id;nev;telefonszam;email
 2;Balogh Tamás;+36-00-000-0012;tamas.balogh11@example.com
-3;Balogh Tamás;+36-00-000-0012;tamas.balogh11@example.com
 4;Farkas Réka;+36-00-000-0012;reka.farkas10@example.com
 5;Horváth Bence;+36-00-000-0005;bence.horvath05@example.com
 6;Varga Dóra;+36-00-000-0006;dora.varga06@example.com
@@ -96,5 +95,3 @@ id;nev;telefonszam;email
 98;Rácz Bianka;+36-00-000-0098;bianka.racz98@example.com
 99;Fekete Patrik;+36-00-000-0099;patrik.fekete99@example.com
 100;Balogh Zsófia;+36-00-000-0100;zsofia.balogh100@example.com
-2;Balogh Tamás;+36-00-000-0012;tamas.balogh11@example.com
-3;Balogh Tamás;+36-00-000-0012;tamas.balogh11@example.com

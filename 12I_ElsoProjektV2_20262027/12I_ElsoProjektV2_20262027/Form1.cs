@@ -41,5 +41,10 @@ namespace _12I_ElsoProjektV2_20262027
         {
             new Booking().Show();
         }
+
+        private void btnStatisztikak_Click(object sender, EventArgs e)
+        {
+            new Statistics().Show();
+        }
     }
 }

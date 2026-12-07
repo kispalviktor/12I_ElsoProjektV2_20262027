@@ -3,28 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\kispalviktor\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\kispalviktor\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\kispalviktor\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\kispalviktor\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|c:\\users\\kispalviktor\\documents\\github\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\12i_elsoprojektv2_20262027\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12i_elsoprojektv2_20262027\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9ACFF1E-660C-45A1-BCA2-87F6FB8083A3}|12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027.csproj|solutionrelative:12i_elsoprojektv2_20262027\\statistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,11 +34,49 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Room.cs",
+              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Room.cs",
+              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Room.cs",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Room.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:37:27.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
+              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Guest.cs",
+              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Guest.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAQwFYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T17:30:25.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs",
+              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Form1.cs",
+              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs [Design]",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:57:03.422Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Room.cs [Design]",
               "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Room.cs",
               "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Room.cs",
@@ -50,64 +88,25 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Guest.cs",
-              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
-              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Guest.cs",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Guest.cs",
-              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Guest.cs",
-              "ViewState": "AgIAABEAAAAAAAAAAAAAwCMAAABHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-29T17:30:25.645Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Statistics.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Statistics.cs",
-              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Statistics.cs",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Statistics.cs [Design]*",
-              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Statistics.cs [Design]*",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T10:46:22.925Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Room.cs",
-              "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Room.cs",
-              "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Room.cs",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Room.cs",
-              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Room.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAiwDIAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T10:37:27.046Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Statistics.cs",
               "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Statistics.cs",
               "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Statistics.cs",
-              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Statistics.cs*",
-              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Statistics.cs*",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAMAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Statistics.cs",
+              "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Statistics.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAUwBsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T10:34:44.653Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-30T10:34:44.653Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs",
               "RelativeDocumentMoniker": "12I_ElsoProjektV2_20262027\\Form1.cs",
               "ToolTip": "C:\\Users\\KispalViktor\\Documents\\GitHub\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\12I_ElsoProjektV2_20262027\\Form1.cs",
               "RelativeToolTip": "12I_ElsoProjektV2_20262027\\Form1.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAUwC4AAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T17:35:35.525Z",
               "EditorCaption": ""

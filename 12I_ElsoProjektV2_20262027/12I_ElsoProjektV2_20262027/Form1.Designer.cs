@@ -32,7 +32,6 @@
             this.btnSzobak = new System.Windows.Forms.Button();
             this.btnVendegek = new System.Windows.Forms.Button();
             this.btnFoglalasok = new System.Windows.Forms.Button();
-            this.btnSzabadSzobak = new System.Windows.Forms.Button();
             this.btnStatisztikak = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
             this.panel1.SuspendLayout();
@@ -92,19 +91,6 @@
             this.btnFoglalasok.UseVisualStyleBackColor = false;
             this.btnFoglalasok.Click += new System.EventHandler(this.btnFoglalasok_Click);
             // 
-            // btnSzabadSzobak
-            // 
-            this.btnSzabadSzobak.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(192)))));
-            this.btnSzabadSzobak.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnSzabadSzobak.Font = new System.Drawing.Font("Arial", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
-            this.btnSzabadSzobak.ForeColor = System.Drawing.Color.White;
-            this.btnSzabadSzobak.Location = new System.Drawing.Point(65, 340);
-            this.btnSzabadSzobak.Name = "btnSzabadSzobak";
-            this.btnSzabadSzobak.Size = new System.Drawing.Size(370, 43);
-            this.btnSzabadSzobak.TabIndex = 4;
-            this.btnSzabadSzobak.Text = "Szabad szobák";
-            this.btnSzabadSzobak.UseVisualStyleBackColor = false;
-            // 
             // btnStatisztikak
             // 
             this.btnStatisztikak.BackColor = System.Drawing.Color.Yellow;
@@ -133,10 +119,9 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Black;
-            this.ClientSize = new System.Drawing.Size(500, 439);
+            this.ClientSize = new System.Drawing.Size(500, 387);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.btnStatisztikak);
-            this.Controls.Add(this.btnSzabadSzobak);
             this.Controls.Add(this.btnFoglalasok);
             this.Controls.Add(this.btnVendegek);
             this.Controls.Add(this.btnSzobak);
@@ -155,7 +140,6 @@
         private System.Windows.Forms.Button btnSzobak;
         private System.Windows.Forms.Button btnVendegek;
         private System.Windows.Forms.Button btnFoglalasok;
-        private System.Windows.Forms.Button btnSzabadSzobak;
         private System.Windows.Forms.Button btnStatisztikak;
         private System.Windows.Forms.Panel panel1;
     }

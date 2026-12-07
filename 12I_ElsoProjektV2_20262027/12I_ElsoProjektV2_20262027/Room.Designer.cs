@@ -126,7 +126,7 @@
             // 
             this.btnHozzaad.BackColor = System.Drawing.Color.White;
             this.btnHozzaad.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnHozzaad.ForeColor = System.Drawing.Color.Green;
+            this.btnHozzaad.ForeColor = System.Drawing.Color.Maroon;
             this.btnHozzaad.Location = new System.Drawing.Point(100, 525);
             this.btnHozzaad.Name = "btnHozzaad";
             this.btnHozzaad.Size = new System.Drawing.Size(100, 25);
@@ -139,7 +139,7 @@
             // 
             this.btnKereses.BackColor = System.Drawing.Color.White;
             this.btnKereses.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnKereses.ForeColor = System.Drawing.Color.Green;
+            this.btnKereses.ForeColor = System.Drawing.Color.Maroon;
             this.btnKereses.Location = new System.Drawing.Point(415, 450);
             this.btnKereses.Name = "btnKereses";
             this.btnKereses.Size = new System.Drawing.Size(100, 25);
@@ -152,7 +152,7 @@
             // 
             this.btnListazas.BackColor = System.Drawing.Color.White;
             this.btnListazas.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnListazas.ForeColor = System.Drawing.Color.Green;
+            this.btnListazas.ForeColor = System.Drawing.Color.Maroon;
             this.btnListazas.Location = new System.Drawing.Point(415, 490);
             this.btnListazas.Name = "btnListazas";
             this.btnListazas.Size = new System.Drawing.Size(100, 25);
@@ -309,7 +309,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 14F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.Green;
+            this.BackColor = System.Drawing.Color.Maroon;
             this.ClientSize = new System.Drawing.Size(933, 575);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.txtbxSzobaszam);

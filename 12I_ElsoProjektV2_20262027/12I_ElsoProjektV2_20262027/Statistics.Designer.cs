@@ -125,6 +125,7 @@
             this.btnVisszaAFooldalra.TabIndex = 26;
             this.btnVisszaAFooldalra.Text = "Vissza a Főoldalra";
             this.btnVisszaAFooldalra.UseVisualStyleBackColor = false;
+            this.btnVisszaAFooldalra.Click += new System.EventHandler(this.btnVisszaAFooldalra_Click);
             // 
             // label4
             // 
@@ -219,7 +220,7 @@
             this.Font = new System.Drawing.Font("Arial Narrow", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.Margin = new System.Windows.Forms.Padding(2, 3, 2, 3);
             this.Name = "Statistics";
-            this.Text = "Statistics";
+            this.Text = "Szállodai Foglaláskezelő : Statisztikák";
             this.Load += new System.EventHandler(this.Statistics_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();

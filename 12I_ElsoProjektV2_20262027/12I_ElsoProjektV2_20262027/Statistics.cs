@@ -27,5 +27,10 @@ namespace _12I_ElsoProjektV2_20262027
         {
             
         }
+
+        private void btnVisszaAFooldalra_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

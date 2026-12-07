@@ -82,5 +82,10 @@ namespace _12I_ElsoProjektV2_20262027
             dataGridView1.MultiSelect = false;
             dataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
         }
+
+        private void btnVisszaAFooldalra_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

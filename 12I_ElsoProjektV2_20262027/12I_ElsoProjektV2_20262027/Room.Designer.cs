@@ -126,7 +126,7 @@
             // 
             this.btnHozzaad.BackColor = System.Drawing.Color.White;
             this.btnHozzaad.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnHozzaad.ForeColor = System.Drawing.Color.Maroon;
+            this.btnHozzaad.ForeColor = System.Drawing.Color.Red;
             this.btnHozzaad.Location = new System.Drawing.Point(100, 525);
             this.btnHozzaad.Name = "btnHozzaad";
             this.btnHozzaad.Size = new System.Drawing.Size(100, 25);
@@ -139,7 +139,7 @@
             // 
             this.btnKereses.BackColor = System.Drawing.Color.White;
             this.btnKereses.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnKereses.ForeColor = System.Drawing.Color.Maroon;
+            this.btnKereses.ForeColor = System.Drawing.Color.Red;
             this.btnKereses.Location = new System.Drawing.Point(415, 450);
             this.btnKereses.Name = "btnKereses";
             this.btnKereses.Size = new System.Drawing.Size(100, 25);
@@ -152,7 +152,7 @@
             // 
             this.btnListazas.BackColor = System.Drawing.Color.White;
             this.btnListazas.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
-            this.btnListazas.ForeColor = System.Drawing.Color.Maroon;
+            this.btnListazas.ForeColor = System.Drawing.Color.Red;
             this.btnListazas.Location = new System.Drawing.Point(415, 490);
             this.btnListazas.Name = "btnListazas";
             this.btnListazas.Size = new System.Drawing.Size(100, 25);
@@ -163,10 +163,10 @@
             // 
             // btnSzobaTorlese
             // 
-            this.btnSzobaTorlese.BackColor = System.Drawing.Color.Red;
+            this.btnSzobaTorlese.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(0)))), ((int)(((byte)(0)))));
             this.btnSzobaTorlese.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnSzobaTorlese.Font = new System.Drawing.Font("Arial", 14.25F, System.Drawing.FontStyle.Bold);
-            this.btnSzobaTorlese.ForeColor = System.Drawing.Color.White;
+            this.btnSzobaTorlese.ForeColor = System.Drawing.Color.Yellow;
             this.btnSzobaTorlese.Location = new System.Drawing.Point(637, 318);
             this.btnSzobaTorlese.Name = "btnSzobaTorlese";
             this.btnSzobaTorlese.Size = new System.Drawing.Size(282, 35);
@@ -309,7 +309,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 14F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.Maroon;
+            this.BackColor = System.Drawing.Color.Red;
             this.ClientSize = new System.Drawing.Size(933, 575);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.txtbxSzobaszam);

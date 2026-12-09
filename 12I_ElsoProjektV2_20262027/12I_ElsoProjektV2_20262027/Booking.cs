@@ -11,6 +11,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using static _12I_ElsoProjektV2_20262027.Guest;
 using static _12I_ElsoProjektV2_20262027.Room;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace _12I_ElsoProjektV2_20262027
 {
@@ -30,10 +31,10 @@ namespace _12I_ElsoProjektV2_20262027
 
             public override string ToString()
             {
-                return this.id + ";" + this.vendeg + ";" +
-                    this.szoba + ";" + this.erkezes + ";" +
-                    this.tavozas + ";" + this.vendegek + ";" + 
-                    this.aktiv + ";" + this.ejszakak + ";" + this.osszeg;
+                string erkezesStr = this.erkezes.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+                string tavozasStr = this.tavozas.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+
+                return $"{this.id};{this.vendeg};{this.szoba};{erkezesStr};{tavozasStr};{this.vendegek};{this.aktiv};{this.ejszakak};{this.osszeg}";
             }
         }
 
@@ -45,9 +46,11 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void Booking_Load(object sender, EventArgs e)
         {
+            cBAllapot.SelectedItem = "aktív";
+
             if (!File.Exists("Booking.csv"))
             {
-                StreamWriter sw = new StreamWriter("Booking.csv");
+                StreamWriter sw = new StreamWriter("Booking.csv", false, Encoding.UTF8);
                 sw.WriteLine("id;vendeg;szoba;erkezes;tavozas;vendegek;aktiv;ejszakak;osszeg");
                 sw.Close();
             }
@@ -102,7 +105,7 @@ namespace _12I_ElsoProjektV2_20262027
 
             if (talalatok.Count == 0)
             {
-                MessageBox.Show("Nem található ilyen vendég.");
+                MessageBox.Show("Nem található ilyen foglalás.");
                 dataGridView1.DataSource = foglalasok;
                 dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
                 dataGridView1.ReadOnly = true;
@@ -110,6 +113,109 @@ namespace _12I_ElsoProjektV2_20262027
             else
             {
                 dataGridView1.DataSource = talalatok;
+            }
+        }
+
+        private void Mentes()
+        {
+            StreamWriter sw = new StreamWriter("Booking.csv", false, Encoding.UTF8);
+
+            sw.WriteLine("id;vendeg;szoba;erkezes;tavozas;vendegek;aktiv;ejszakak;osszeg");
+
+            foreach (Bookings f in foglalasok)
+            {
+                sw.WriteLine(f.ToString());
+
+                string erkezesStr = f.erkezes.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+                string tavozasStr = f.tavozas.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+
+                sw.WriteLine($"{f.id};{f.vendeg};{f.szoba};{erkezesStr};{tavozasStr};{f.vendegek};{f.aktiv};{f.ejszakak};{f.osszeg}");
+            }
+
+            sw.Close();
+        }
+
+        private void btnMerzokKiuritese_Click(object sender, EventArgs e)
+        {
+            txtbxNev.Text = "";
+            txtbxSzoba.Text = "";
+            dTPErkezes.Value = DateTime.Now;
+            dTPTavozas.Value = DateTime.Now;
+            nUPVendegek.Value = 1;
+            cBAllapot.SelectedItem = "Aktív";
+            lblAr.Text = "0 Ft";
+        }
+
+        private void lblAr_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex < 0) return;
+
+            Bookings kijelolt = dataGridView1.Rows[e.RowIndex].DataBoundItem as Bookings;
+            if (kijelolt == null) return;
+
+            txtbxNev.Text = kijelolt.vendeg;
+            txtbxSzoba.Text = kijelolt.szoba.ToString();
+            dTPErkezes.Value = kijelolt.erkezes;
+            dTPTavozas.Value = kijelolt.tavozas;
+            nUPVendegek.Value = kijelolt.vendegek;
+            lblAr.Text = kijelolt.osszeg.ToString("N0") + " Ft";
+        }
+
+        private void btnFoglalasTorlese_Click(object sender, EventArgs e)
+        {
+            if (dataGridView1.CurrentRow != null)
+            {
+                Bookings f = (Bookings)dataGridView1.CurrentRow.DataBoundItem;
+
+                if (MessageBox.Show("Biztosan törli ezt a foglalást?",
+                    "Törlés", MessageBoxButtons.YesNo) == DialogResult.Yes)
+                {
+                    foglalasok.Remove(f);
+                    Mentes();
+
+                    dataGridView1.DataSource = foglalasok;
+                }
+            }
+            else
+            {
+                MessageBox.Show("Válasszon ki egy foglalást.");
+            }
+        }
+
+        private void btnFoglalasModositasa_Click(object sender, EventArgs e)
+        {
+            
+        }
+
+        private void btnFoglalasHozzaadas_Click(object sender, EventArgs e)
+        {
+            if (txtbxNev.Text == "" || txtbxSzoba.Text == "" || dTPErkezes.Value == DateTime.MinValue || dTPTavozas.Value == DateTime.MinValue || cBAllapot.Text == "")
+            {
+                MessageBox.Show("Kérem töltse ki az összes mezőt");
+            }
+            else
+            {
+                Bookings v = new Bookings();
+                v.id = foglalasok.Count + 1;
+                v.vendeg = txtbxNev.Text;
+                v.szoba = int.Parse(txtbxSzoba.Text);
+                v.erkezes = dTPErkezes.Value;
+                v.tavozas = dTPTavozas.Value;
+                v.vendegek = (int)nUPVendegek.Value;
+                v.osszeg = int.Parse(lblAr.Text.Replace(" Ft", ""));
+                foglalasok.Add(v);
+                StreamWriter sw = new StreamWriter("foglalasok.csv", false, Encoding.UTF8);
+                sw.WriteLine(v.ToString());
+                sw.Close();
+
+                MessageBox.Show($"Foglalás sikeresen hozzáadva!");
+
+                Mentes();
             }
         }
     }

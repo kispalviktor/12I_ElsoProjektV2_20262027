@@ -1,6 +1,7 @@
 ﻿using System;
 using System.ComponentModel;
 using System.IO;
+using System.Text;
 using System.Windows.Forms;
 
 namespace _12I_ElsoProjektV2_20262027
@@ -35,7 +36,7 @@ namespace _12I_ElsoProjektV2_20262027
         {
             if (!File.Exists("Room.csv"))
             {
-                StreamWriter sw = new StreamWriter("Room.csv");
+                StreamWriter sw = new StreamWriter("Room.csv", false, Encoding.UTF8);
                 sw.WriteLine("szobaszam;tipus;ferohely;ar;felszereltseg;aktiv");
                 sw.Close();
             }
@@ -239,7 +240,7 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void Mentes()
         {
-            StreamWriter sw = new StreamWriter("Room.csv");
+            StreamWriter sw = new StreamWriter("Room.csv", false, Encoding.UTF8);
 
             sw.WriteLine("szobaszam;tipus;ferohely;ar;felszereltseg;aktiv");
 

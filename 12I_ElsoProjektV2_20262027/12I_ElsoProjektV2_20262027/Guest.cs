@@ -56,7 +56,7 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void Mentes()
         {
-            StreamWriter sw = new StreamWriter("Guest.csv");
+            StreamWriter sw = new StreamWriter("Guest.csv", false, Encoding.UTF8);
 
             sw.WriteLine("id;nev;telefonszam;email");
 
@@ -123,7 +123,7 @@ namespace _12I_ElsoProjektV2_20262027
                 v.telefon = txtbxTelefon.Text;
                 v.email = txtbxEmail.Text;
                 guests.Add(v);
-                StreamWriter sw = new StreamWriter("vendegek.csv", true);
+                StreamWriter sw = new StreamWriter("vendegek.csv", false, Encoding.UTF8);
                 sw.WriteLine(v.ToString());
                 sw.Close();
 
@@ -209,6 +209,13 @@ namespace _12I_ElsoProjektV2_20262027
         private void txtbxKereses_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void btnMerzokKiuritese_Click(object sender, EventArgs e)
+        {
+            txtbxNev.Text = "";
+            txtbxTelefon.Text = "";
+            txtbxEmail.Text = "";
         }
     }
 }

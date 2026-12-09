@@ -55,6 +55,8 @@
             this.lblAr = new System.Windows.Forms.Label();
             this.label9 = new System.Windows.Forms.Label();
             this.btnMerzokKiuritese = new System.Windows.Forms.Button();
+            this.label8 = new System.Windows.Forms.Label();
+            this.lblEjszakakSzama = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nUPVendegek)).BeginInit();
@@ -268,7 +270,7 @@
             this.dTPErkezes.Location = new System.Drawing.Point(439, 441);
             this.dTPErkezes.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.dTPErkezes.Name = "dTPErkezes";
-            this.dTPErkezes.Size = new System.Drawing.Size(278, 20);
+            this.dTPErkezes.Size = new System.Drawing.Size(140, 20);
             this.dTPErkezes.TabIndex = 39;
             // 
             // dTPTavozas
@@ -276,7 +278,7 @@
             this.dTPTavozas.Location = new System.Drawing.Point(439, 471);
             this.dTPTavozas.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.dTPTavozas.Name = "dTPTavozas";
-            this.dTPTavozas.Size = new System.Drawing.Size(278, 20);
+            this.dTPTavozas.Size = new System.Drawing.Size(140, 20);
             this.dTPTavozas.TabIndex = 40;
             // 
             // label4
@@ -391,12 +393,38 @@
             this.btnMerzokKiuritese.UseVisualStyleBackColor = false;
             this.btnMerzokKiuritese.Click += new System.EventHandler(this.btnMerzokKiuritese_Click);
             // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Arial", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label8.ForeColor = System.Drawing.Color.White;
+            this.label8.Location = new System.Drawing.Point(588, 446);
+            this.label8.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(97, 14);
+            this.label8.TabIndex = 49;
+            this.label8.Text = "Éjszakák száma:";
+            // 
+            // lblEjszakakSzama
+            // 
+            this.lblEjszakakSzama.AutoSize = true;
+            this.lblEjszakakSzama.Font = new System.Drawing.Font("Arial", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.lblEjszakakSzama.ForeColor = System.Drawing.Color.White;
+            this.lblEjszakakSzama.Location = new System.Drawing.Point(586, 464);
+            this.lblEjszakakSzama.Margin = new System.Windows.Forms.Padding(5, 0, 5, 0);
+            this.lblEjszakakSzama.Name = "lblEjszakakSzama";
+            this.lblEjszakakSzama.Size = new System.Drawing.Size(26, 29);
+            this.lblEjszakakSzama.TabIndex = 50;
+            this.lblEjszakakSzama.Text = "0";
+            // 
             // Booking
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 14F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Navy;
             this.ClientSize = new System.Drawing.Size(1030, 648);
+            this.Controls.Add(this.lblEjszakakSzama);
+            this.Controls.Add(this.label8);
             this.Controls.Add(this.btnMerzokKiuritese);
             this.Controls.Add(this.label9);
             this.Controls.Add(this.lblAr);
@@ -462,5 +490,7 @@
         private System.Windows.Forms.Label lblAr;
         private System.Windows.Forms.Label label9;
         private System.Windows.Forms.Button btnMerzokKiuritese;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.Label lblEjszakakSzama;
     }
 }

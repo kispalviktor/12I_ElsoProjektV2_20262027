@@ -178,6 +178,7 @@
             this.txtbxKereses.Name = "txtbxKereses";
             this.txtbxKereses.Size = new System.Drawing.Size(203, 20);
             this.txtbxKereses.TabIndex = 11;
+            this.txtbxKereses.TextChanged += new System.EventHandler(this.txtbxKereses_TextChanged);
             // 
             // btnVendegModositasa
             // 

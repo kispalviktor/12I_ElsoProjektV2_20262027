@@ -9,6 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static _12I_ElsoProjektV2_20262027.Guest;
 using static _12I_ElsoProjektV2_20262027.Room;
 
 namespace _12I_ElsoProjektV2_20262027
@@ -23,7 +24,7 @@ namespace _12I_ElsoProjektV2_20262027
             public DateTime erkezes { get; set; }
             public DateTime tavozas { get; set; }
             public int vendegek { get; set; }
-            public bool aktiv { get; set; }
+            public string aktiv { get; set; }
             public int ejszakak { get; set; }
             public int osszeg { get; set; }
 
@@ -66,7 +67,7 @@ namespace _12I_ElsoProjektV2_20262027
                     f.erkezes = DateTime.ParseExact(darabok[3], "yyyy-MM-dd", CultureInfo.InvariantCulture);
                     f.tavozas = DateTime.ParseExact(darabok[4], "yyyy-MM-dd", CultureInfo.InvariantCulture);
                     f.vendegek = int.Parse(darabok[5]);
-                    f.aktiv = bool.Parse(darabok[6]);
+                    f.aktiv = darabok[6];
                     f.ejszakak = int.Parse(darabok[7]);
                     f.osszeg = int.Parse(darabok[8]);
 
@@ -86,6 +87,30 @@ namespace _12I_ElsoProjektV2_20262027
         private void btnVisszaAFooldalra_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void btnKereses_Click(object sender, EventArgs e)
+        {
+            BindingList<Bookings> talalatok = new BindingList<Bookings>();
+            foreach (Bookings f in foglalasok)
+            {
+                if (txtbxKereses.Text == f.vendeg || txtbxKereses.Text == f.szoba.ToString())
+                {
+                    talalatok.Add(f);
+                }
+            }
+
+            if (talalatok.Count == 0)
+            {
+                MessageBox.Show("Nem található ilyen vendég.");
+                dataGridView1.DataSource = foglalasok;
+                dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+                dataGridView1.ReadOnly = true;
+            }
+            else
+            {
+                dataGridView1.DataSource = talalatok;
+            }
         }
     }
 }

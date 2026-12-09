@@ -205,5 +205,10 @@ namespace _12I_ElsoProjektV2_20262027
 
             return v;
         }
+
+        private void txtbxKereses_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

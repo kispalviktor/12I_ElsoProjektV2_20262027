@@ -33,7 +33,14 @@
             this.btnFoglalasHozzaadas = new System.Windows.Forms.Button();
             this.btnFoglalasTorlese = new System.Windows.Forms.Button();
             this.btnFoglalasModositasa = new System.Windows.Forms.Button();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
+            this.lblVendegKereses = new System.Windows.Forms.Label();
+            this.txtbxKereses = new System.Windows.Forms.TextBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.btnKereses = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // dataGridView1
@@ -99,12 +106,81 @@
             this.btnFoglalasModositasa.Text = "Foglalás Módosítása";
             this.btnFoglalasModositasa.UseVisualStyleBackColor = false;
             // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            this.panel1.Controls.Add(this.flowLayoutPanel1);
+            this.panel1.Controls.Add(this.lblVendegKereses);
+            this.panel1.Controls.Add(this.txtbxKereses);
+            this.panel1.Controls.Add(this.label6);
+            this.panel1.Controls.Add(this.btnKereses);
+            this.panel1.Location = new System.Drawing.Point(12, 313);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(251, 154);
+            this.panel1.TabIndex = 30;
+            // 
+            // flowLayoutPanel1
+            // 
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(125, 26);
+            this.flowLayoutPanel1.Name = "flowLayoutPanel1";
+            this.flowLayoutPanel1.Size = new System.Drawing.Size(8, 8);
+            this.flowLayoutPanel1.TabIndex = 17;
+            // 
+            // lblVendegKereses
+            // 
+            this.lblVendegKereses.AutoSize = true;
+            this.lblVendegKereses.Font = new System.Drawing.Font("Arial", 15.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.lblVendegKereses.ForeColor = System.Drawing.Color.White;
+            this.lblVendegKereses.Location = new System.Drawing.Point(16, 16);
+            this.lblVendegKereses.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblVendegKereses.Name = "lblVendegKereses";
+            this.lblVendegKereses.Size = new System.Drawing.Size(110, 24);
+            this.lblVendegKereses.TabIndex = 9;
+            this.lblVendegKereses.Text = "KERESÉS";
+            // 
+            // txtbxKereses
+            // 
+            this.txtbxKereses.Location = new System.Drawing.Point(20, 70);
+            this.txtbxKereses.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            this.txtbxKereses.Name = "txtbxKereses";
+            this.txtbxKereses.Size = new System.Drawing.Size(203, 20);
+            this.txtbxKereses.TabIndex = 11;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Arial", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.label6.ForeColor = System.Drawing.Color.White;
+            this.label6.Location = new System.Drawing.Point(17, 53);
+            this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(187, 14);
+            this.label6.TabIndex = 13;
+            this.label6.Text = "Vendég vagy szobaszám alapján:";
+            // 
+            // btnKereses
+            // 
+            this.btnKereses.BackColor = System.Drawing.Color.White;
+            this.btnKereses.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnKereses.Font = new System.Drawing.Font("Arial", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.btnKereses.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(0)))), ((int)(((byte)(64)))));
+            this.btnKereses.Location = new System.Drawing.Point(75, 107);
+            this.btnKereses.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            this.btnKereses.Name = "btnKereses";
+            this.btnKereses.Size = new System.Drawing.Size(88, 25);
+            this.btnKereses.TabIndex = 16;
+            this.btnKereses.Text = "Keresés";
+            this.btnKereses.UseVisualStyleBackColor = false;
+            this.btnKereses.Click += new System.EventHandler(this.btnKereses_Click);
+            // 
             // Booking
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Navy;
             this.ClientSize = new System.Drawing.Size(933, 485);
+            this.Controls.Add(this.panel1);
             this.Controls.Add(this.btnFoglalasHozzaadas);
             this.Controls.Add(this.btnFoglalasTorlese);
             this.Controls.Add(this.btnFoglalasModositasa);
@@ -114,6 +190,8 @@
             this.Text = "Szállodai Foglaláskezelő : Foglalások";
             this.Load += new System.EventHandler(this.Booking_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -125,5 +203,11 @@
         private System.Windows.Forms.Button btnFoglalasHozzaadas;
         private System.Windows.Forms.Button btnFoglalasTorlese;
         private System.Windows.Forms.Button btnFoglalasModositasa;
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
+        private System.Windows.Forms.Label lblVendegKereses;
+        private System.Windows.Forms.TextBox txtbxKereses;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Button btnKereses;
     }
 }

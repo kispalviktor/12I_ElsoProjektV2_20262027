@@ -85,7 +85,7 @@ namespace _12I_ElsoProjektV2_20262027
             BindingList<Guests> talalatok = new BindingList<Guests>();
             foreach (Guests v in guests)
             {
-                if (txtbxKereses.Text == v.nev || txtbxKereses.Text == v.telefon || txtbxKereses.Text == v.email)
+                if (v.nev.Contains(txtbxKereses.Text) || v.telefon.Contains(txtbxKereses.Text) || v.email.Contains(txtbxKereses.Text))
                 {
                     talalatok.Add(v);
                 }
@@ -158,7 +158,7 @@ namespace _12I_ElsoProjektV2_20262027
         {
             if (dataGridView1.CurrentRow == null)
             {
-                MessageBox.Show("Válasszon ki egy szobát.");
+                MessageBox.Show("Válasszon ki egy vendéget.");
                 return;
             }
 

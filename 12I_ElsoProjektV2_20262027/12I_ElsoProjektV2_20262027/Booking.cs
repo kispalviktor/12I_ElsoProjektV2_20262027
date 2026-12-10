@@ -97,7 +97,7 @@ namespace _12I_ElsoProjektV2_20262027
             BindingList<Bookings> talalatok = new BindingList<Bookings>();
             foreach (Bookings f in foglalasok)
             {
-                if (txtbxKereses.Text == f.vendeg || txtbxKereses.Text == f.szoba.ToString())
+                if (f.vendeg.Contains(txtbxKereses.Text) || f.szoba.ToString().Contains(txtbxKereses.Text))
                 {
                     talalatok.Add(f);
                 }
@@ -217,6 +217,11 @@ namespace _12I_ElsoProjektV2_20262027
 
                 Mentes();
             }
+        }
+
+        private void txtbxKereses_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

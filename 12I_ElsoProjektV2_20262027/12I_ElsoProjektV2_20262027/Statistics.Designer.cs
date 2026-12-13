@@ -52,7 +52,7 @@
             this.label1.Location = new System.Drawing.Point(26, 135);
             this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(225, 29);
+            this.label1.Size = new System.Drawing.Size(281, 35);
             this.label1.TabIndex = 0;
             this.label1.Text = "Foglalások száma:";
             // 
@@ -64,9 +64,10 @@
             this.lblFoglalasokSzama.Location = new System.Drawing.Point(422, 135);
             this.lblFoglalasokSzama.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblFoglalasokSzama.Name = "lblFoglalasokSzama";
-            this.lblFoglalasokSzama.Size = new System.Drawing.Size(26, 29);
+            this.lblFoglalasokSzama.Size = new System.Drawing.Size(32, 35);
             this.lblFoglalasokSzama.TabIndex = 1;
             this.lblFoglalasokSzama.Text = "0";
+            this.lblFoglalasokSzama.Click += new System.EventHandler(this.lblFoglalasokSzama_Click);
             // 
             // panel1
             // 
@@ -85,7 +86,7 @@
             this.label2.ForeColor = System.Drawing.Color.Yellow;
             this.label2.Location = new System.Drawing.Point(164, 38);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(386, 75);
+            this.label2.Size = new System.Drawing.Size(478, 93);
             this.label2.TabIndex = 3;
             this.label2.Text = "Statisztikák";
             // 
@@ -97,7 +98,7 @@
             this.label3.Location = new System.Drawing.Point(26, 178);
             this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(352, 29);
+            this.label3.Size = new System.Drawing.Size(436, 35);
             this.label3.TabIndex = 3;
             this.label3.Text = "Leggyakrabban foglalt szoba:";
             // 
@@ -109,9 +110,10 @@
             this.lblLeggyakrabbanFoglaltSzoba.Location = new System.Drawing.Point(422, 178);
             this.lblLeggyakrabbanFoglaltSzoba.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblLeggyakrabbanFoglaltSzoba.Name = "lblLeggyakrabbanFoglaltSzoba";
-            this.lblLeggyakrabbanFoglaltSzoba.Size = new System.Drawing.Size(26, 29);
+            this.lblLeggyakrabbanFoglaltSzoba.Size = new System.Drawing.Size(32, 35);
             this.lblLeggyakrabbanFoglaltSzoba.TabIndex = 4;
             this.lblLeggyakrabbanFoglaltSzoba.Text = "0";
+            this.lblLeggyakrabbanFoglaltSzoba.Click += new System.EventHandler(this.lblLeggyakrabbanFoglaltSzoba_Click);
             // 
             // btnVisszaAFooldalra
             // 
@@ -135,7 +137,7 @@
             this.label4.Location = new System.Drawing.Point(26, 220);
             this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(175, 29);
+            this.label4.Size = new System.Drawing.Size(221, 35);
             this.label4.TabIndex = 27;
             this.label4.Text = "Teljes bevétel:";
             // 
@@ -147,9 +149,10 @@
             this.lblTeljesBevetel.Location = new System.Drawing.Point(422, 220);
             this.lblTeljesBevetel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTeljesBevetel.Name = "lblTeljesBevetel";
-            this.lblTeljesBevetel.Size = new System.Drawing.Size(26, 29);
+            this.lblTeljesBevetel.Size = new System.Drawing.Size(32, 35);
             this.lblTeljesBevetel.TabIndex = 28;
             this.lblTeljesBevetel.Text = "0";
+            this.lblTeljesBevetel.Click += new System.EventHandler(this.lblTeljesBevetel_Click);
             // 
             // label5
             // 
@@ -159,7 +162,7 @@
             this.label5.Location = new System.Drawing.Point(26, 263);
             this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(331, 29);
+            this.label5.Size = new System.Drawing.Size(410, 35);
             this.label5.TabIndex = 29;
             this.label5.Text = "Legnépszerűbb szobatípus:";
             // 
@@ -171,9 +174,10 @@
             this.lblLegnepszerubbSzobatipus.Location = new System.Drawing.Point(422, 263);
             this.lblLegnepszerubbSzobatipus.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblLegnepszerubbSzobatipus.Name = "lblLegnepszerubbSzobatipus";
-            this.lblLegnepszerubbSzobatipus.Size = new System.Drawing.Size(26, 29);
+            this.lblLegnepszerubbSzobatipus.Size = new System.Drawing.Size(32, 35);
             this.lblLegnepszerubbSzobatipus.TabIndex = 30;
             this.lblLegnepszerubbSzobatipus.Text = "0";
+            this.lblLegnepszerubbSzobatipus.Click += new System.EventHandler(this.lblLegnepszerubbSzobatipus_Click);
             // 
             // label6
             // 
@@ -183,7 +187,7 @@
             this.label6.Location = new System.Drawing.Point(26, 304);
             this.label6.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(300, 29);
+            this.label6.Size = new System.Drawing.Size(372, 35);
             this.label6.TabIndex = 31;
             this.label6.Text = "Átlagos tartózkodási idő:";
             // 
@@ -195,13 +199,14 @@
             this.lblAltalanosTartozkodasiIdo.Location = new System.Drawing.Point(422, 304);
             this.lblAltalanosTartozkodasiIdo.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblAltalanosTartozkodasiIdo.Name = "lblAltalanosTartozkodasiIdo";
-            this.lblAltalanosTartozkodasiIdo.Size = new System.Drawing.Size(26, 29);
+            this.lblAltalanosTartozkodasiIdo.Size = new System.Drawing.Size(32, 35);
             this.lblAltalanosTartozkodasiIdo.TabIndex = 32;
             this.lblAltalanosTartozkodasiIdo.Text = "0";
+            this.lblAltalanosTartozkodasiIdo.Click += new System.EventHandler(this.lblAltalanosTartozkodasiIdo_Click);
             // 
             // Statistics
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(5F, 15F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Navy;
             this.ClientSize = new System.Drawing.Size(673, 403);

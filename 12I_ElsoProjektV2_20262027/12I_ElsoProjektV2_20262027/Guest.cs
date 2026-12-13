@@ -162,6 +162,12 @@ namespace _12I_ElsoProjektV2_20262027
                 return;
             }
 
+            if(txtbxNev.Text == "" || txtbxTelefon.Text == "" || txtbxEmail.Text == "")
+            {
+                MessageBox.Show("Kérem töltse ki az összes mezőt");
+                return;
+            }
+
             Guests v = (Guests)dataGridView1.CurrentRow.DataBoundItem;
             Guests uj = Adatok();
 

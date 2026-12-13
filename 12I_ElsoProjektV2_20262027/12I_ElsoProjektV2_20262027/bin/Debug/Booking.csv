@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 id;vendeg;szoba;erkezes;tavozas;vendegek;aktiv;ejszakak;osszeg
 1;Boros Csaba;402;2026-01-08;2026-01-11;1;lemondott;3;60000
 2;Balogh Tamás;401;2026-01-14;2026-01-19;2;lemondott;5;140000
@@ -149,3 +150,56 @@ id;vendeg;szoba;erkezes;tavozas;vendegek;aktiv;ejszakak;osszeg
 148;Király Máté;307;2027-03-06;2027-03-08;1;aktív;2;88000
 149;Mészáros Fanni;213;2027-03-14;2027-03-15;2;lemondott;1;30000
 150;Pálfi Zétény;419;2027-03-16;2027-03-17;2;teljesítve;1;28000
+=======
+﻿id;vendeg;szoba;erkezes;tavozas;vendegek;aktiv;ejszakak;osszeg
+1;Papp Lilla;219;2026-02-14;2026-02-21;2;aktív;7;203000
+2;Farkas Réka;314;2026-10-02;2026-10-11;3;lemondott;9;378000
+3;Papp Lilla;203;2026-03-11;2026-03-17;3;lemondott;6;108000
+4;Lakatos Dániel;216;2026-03-25;2026-03-26;2;aktív;1;29000
+5;Vörös Petra;314;2026-02-05;2026-02-06;3;teljesítve;1;42000
+6;Pálfi Zétény;116;2026-01-23;2026-01-25;1;aktív;2;40000
+7;Horváth Bence;302;2026-08-09;2026-08-19;2;lemondott;10;250000
+8;Gulyás Vivien;106;2026-06-06;2026-06-12;1;aktív;6;90000
+9;Kovács Milán;511;2026-09-27;2026-10-07;2;aktív;10;310000
+10;Fenyvesi Sára;512;2026-09-20;2026-09-27;1;teljesítve;7;126000
+11;Varga Ádám;320;2026-07-11;2026-07-20;1;teljesítve;9;261000
+12;Fodor Milán;113;2026-09-07;2026-09-12;1;lemondott;5;140000
+13;Péterfi Kristóf;419;2026-07-20;2026-07-22;2;lemondott;2;56000
+14;Barta Bence;309;2026-01-09;2026-01-13;1;teljesítve;4;236000
+15;Békési Ildikó;103;2026-06-30;2026-07-04;2;teljesítve;4;100000
+16;Puskás Bettina;109;2026-11-24;2026-11-29;2;teljesítve;5;135000
+17;Rácz Bianka;213;2026-10-06;2026-10-14;1;aktív;8;240000
+18;Bíró Vivien;403;2026-07-13;2026-07-21;1;aktív;8;168000
+19;Balázs Roland;405;2026-04-09;2026-04-10;3;lemondott;1;43000
+20;Takács Martin;219;2026-08-11;2026-08-18;1;aktív;7;203000
+21;Farkas Balázs;110;2026-09-19;2026-09-25;1;aktív;6;126000
+22;Bárány Márton;103;2026-10-02;2026-10-09;1;teljesítve;7;175000
+23;Juhász Eszter;511;2026-07-26;2026-07-27;2;lemondott;1;31000
+24;Gulyás Vivien;106;2026-10-15;2026-10-21;1;lemondott;6;90000
+25;Molnár Zsófia;511;2026-11-22;2026-11-25;2;aktív;3;93000
+26;Simon Tamás;516;2026-03-15;2026-03-21;3;aktív;6;204000
+27;Mészáros Fanni;510;2026-01-30;2026-02-08;2;teljesítve;9;243000
+28;Fazekas Erik;201;2026-12-02;2026-12-07;1;lemondott;5;100000
+29;Török Alexandra;416;2026-06-22;2026-07-01;1;teljesítve;9;216000
+30;Somogyi Norbert;504;2026-07-17;2026-07-24;1;teljesítve;7;217000
+31;Balázs Roland;405;2026-12-09;2026-12-10;3;lemondott;1;43000
+32;Balogh Levente;515;2026-08-19;2026-08-24;2;aktív;5;135000
+33;Antal Dorina;414;2026-06-16;2026-06-25;2;lemondott;9;387000
+34;Puskás Bettina;116;2026-10-07;2026-10-13;1;teljesítve;6;120000
+35;Péterfi Kristóf;114;2026-05-20;2026-05-29;1;aktív;9;297000
+36;Deák Richárd;218;2026-07-23;2026-07-24;1;aktív;1;26000
+37;Puskás Bettina;209;2026-01-09;2026-01-13;3;teljesítve;4;188000
+38;Király Máté;113;2026-11-04;2026-11-10;1;lemondott;6;168000
+39;Nagy Lilián;416;2026-03-10;2026-03-19;1;lemondott;9;216000
+40;Jakab Péter;317;2026-01-15;2026-01-20;4;lemondott;5;240000
+41;Fenyvesi Sára;212;2026-09-14;2026-09-17;1;teljesítve;3;171000
+42;Kovács Milán;411;2026-06-25;2026-07-05;1;teljesítve;10;160000
+43;Papp Lilla;312;2026-08-24;2026-08-30;3;lemondott;6;198000
+44;Bálint Melinda;311;2026-04-21;2026-04-29;2;aktív;8;248000
+45;Fodor Milán;314;2026-02-01;2026-02-08;4;teljesítve;7;294000
+46;Kelemen Áron;206;2026-10-14;2026-10-21;2;aktív;7;203000
+47;Boros Csaba;118;2026-05-16;2026-05-25;1;aktív;9;171000
+48;Bognár Kitti;108;2026-10-28;2026-11-04;3;aktív;7;301000
+49;Csonka Botond;502;2026-06-16;2026-06-20;3;lemondott;4;136000
+50;Barta Mónika;403;2026-10-16;2026-10-26;1;aktív;10;210000
+>>>>>>> Stashed changes

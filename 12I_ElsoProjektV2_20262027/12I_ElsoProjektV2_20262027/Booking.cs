@@ -39,6 +39,7 @@ namespace _12I_ElsoProjektV2_20262027
         }
 
         private BindingList<Bookings> foglalasok = new BindingList<Bookings>();
+
         public Booking()
         {
             InitializeComponent();
@@ -46,7 +47,7 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void Booking_Load(object sender, EventArgs e)
         {
-            cBAllapot.SelectedItem = "aktív";
+            cBAllapot.SelectedItem = "Aktív";
 
             if (!File.Exists("Booking.csv"))
             {
@@ -55,7 +56,7 @@ namespace _12I_ElsoProjektV2_20262027
                 sw.Close();
             }
 
-            string[] sorok = File.ReadAllLines("Booking.csv");
+            string[] sorok = File.ReadAllLines("Booking.csv", Encoding.UTF8);
 
             for (int i = 1; i < sorok.Length; i++)
             {
@@ -125,11 +126,6 @@ namespace _12I_ElsoProjektV2_20262027
             foreach (Bookings f in foglalasok)
             {
                 sw.WriteLine(f.ToString());
-
-                string erkezesStr = f.erkezes.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
-                string tavozasStr = f.tavozas.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
-
-                sw.WriteLine($"{f.id};{f.vendeg};{f.szoba};{erkezesStr};{tavozasStr};{f.vendegek};{f.aktiv};{f.ejszakak};{f.osszeg}");
             }
 
             sw.Close();
@@ -163,6 +159,7 @@ namespace _12I_ElsoProjektV2_20262027
             dTPErkezes.Value = kijelolt.erkezes;
             dTPTavozas.Value = kijelolt.tavozas;
             nUPVendegek.Value = kijelolt.vendegek;
+            cBAllapot.Text = kijelolt.aktiv;
             lblAr.Text = kijelolt.osszeg.ToString("N0") + " Ft";
         }
 
@@ -187,9 +184,71 @@ namespace _12I_ElsoProjektV2_20262027
             }
         }
 
+        private Bookings Adatok()
+        {
+            if (txtbxNev.Text.Contains(";") || txtbxSzoba.Text.Contains(";"))
+            {
+                MessageBox.Show("Pontosvessző nem használható.");
+                return null;
+            }
+
+            int ejszakak = (dTPTavozas.Value.Date - dTPErkezes.Value.Date).Days;
+            if (ejszakak < 1)
+            {
+                ejszakak = 1;
+            }
+
+            Bookings f = new Bookings();
+            f.vendeg = txtbxNev.Text;
+            f.szoba = int.Parse(txtbxSzoba.Text);
+            f.erkezes = dTPErkezes.Value;
+            f.tavozas = dTPTavozas.Value;
+            f.vendegek = (int)nUPVendegek.Value;
+            f.aktiv = cBAllapot.Text;
+            f.ejszakak = ejszakak;
+            f.osszeg = ArKiszamitasa();
+
+            return f;
+        }
+
         private void btnFoglalasModositasa_Click(object sender, EventArgs e)
         {
-            
+            if (dataGridView1.CurrentRow == null)
+            {
+                MessageBox.Show("Válasszon ki egy foglalást.");
+                return;
+            }
+
+            if (dTPErkezes.Value.Date > dTPTavozas.Value.Date)
+            {
+                MessageBox.Show("A távozás dátuma nem lehet korábbi, mint az érkezés dátuma.");
+                return;
+            }
+
+            Bookings f = (Bookings)dataGridView1.CurrentRow.DataBoundItem;
+            Bookings uj = Adatok();
+
+            if (uj == null)
+            {
+                return;
+            }
+
+            f.vendeg = uj.vendeg;
+            f.szoba = uj.szoba;
+            f.erkezes = uj.erkezes;
+            f.tavozas = uj.tavozas;
+            f.vendegek = uj.vendegek;
+            f.aktiv = uj.aktiv;
+            f.ejszakak = uj.ejszakak;
+            f.osszeg = uj.osszeg;
+
+            Mentes();
+
+            dataGridView1.DataSource = foglalasok;
+            foglalasok.ResetBindings();
+            lblAr.Text = f.osszeg.ToString("N0") + " Ft";
+
+            MessageBox.Show("Foglalás módosítva.");
         }
 
         private void btnFoglalasHozzaadas_Click(object sender, EventArgs e)
@@ -198,8 +257,20 @@ namespace _12I_ElsoProjektV2_20262027
             {
                 MessageBox.Show("Kérem töltse ki az összes mezőt");
             }
+            else if (dTPErkezes.Value.Date > dTPTavozas.Value.Date)
+            {
+                MessageBox.Show("A távozás dátuma nem lehet korábbi, mint az érkezés dátuma.");
+            }
             else
             {
+                int ejszakak = (dTPTavozas.Value.Date - dTPErkezes.Value.Date).Days;
+                if (ejszakak < 1)
+                {
+                    ejszakak = 1;
+                }
+
+                int ar = ArKiszamitasa();
+
                 Bookings v = new Bookings();
                 v.id = foglalasok.Count + 1;
                 v.vendeg = txtbxNev.Text;
@@ -207,21 +278,90 @@ namespace _12I_ElsoProjektV2_20262027
                 v.erkezes = dTPErkezes.Value;
                 v.tavozas = dTPTavozas.Value;
                 v.vendegek = (int)nUPVendegek.Value;
-                v.osszeg = int.Parse(lblAr.Text.Replace(" Ft", ""));
+                v.aktiv = cBAllapot.Text;
+                v.ejszakak = ejszakak;
+                v.osszeg = ar;
+
                 foglalasok.Add(v);
-                StreamWriter sw = new StreamWriter("foglalasok.csv", false, Encoding.UTF8);
-                sw.WriteLine(v.ToString());
-                sw.Close();
-
-                MessageBox.Show($"Foglalás sikeresen hozzáadva!");
-
                 Mentes();
+
+                lblAr.Text = ar.ToString("N0") + " Ft";
+                MessageBox.Show("Foglalás sikeresen hozzáadva!");
             }
         }
 
         private void txtbxKereses_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private int ArKiszamitasa()
+        {
+            int szoba;
+            if (!int.TryParse(txtbxSzoba.Text, out szoba))
+            {
+                return 0;
+            }
+
+            int ejszakak = (dTPTavozas.Value.Date - dTPErkezes.Value.Date).Days;
+
+            if (ejszakak < 1)
+            {
+                ejszakak = 1;
+            }
+
+            int szobaAr = 0;
+
+            if (File.Exists("Room.csv"))
+            {
+                string[] sorok = File.ReadAllLines("Room.csv", Encoding.UTF8);
+
+                for (int i = 1; i < sorok.Length; i++)
+                {
+                    string[] darabok = sorok[i].Split(';');
+
+                    if (darabok.Length >= 4)
+                    {
+                        int aktualisSzoba;
+                        if (int.TryParse(darabok[0], out aktualisSzoba) && aktualisSzoba == szoba)
+                        {
+                            int.TryParse(darabok[3], out szobaAr);
+                            break;
+                        }
+                    }
+                }
+            }
+
+            return ejszakak * szobaAr;
+        }
+
+        private void FrissitArKijelzest()
+        {
+            int szoba;
+            if (int.TryParse(txtbxSzoba.Text, out szoba))
+            {
+                int ar = ArKiszamitasa();
+                lblAr.Text = ar.ToString("N0") + " Ft";
+            }
+            else
+            {
+                lblAr.Text = "0 Ft";
+            }
+        }
+
+        private void txtbxSzoba_TextChanged(object sender, EventArgs e)
+        {
+            FrissitArKijelzest();
+        }
+
+        private void dTPErkezes_ValueChanged(object sender, EventArgs e)
+        {
+            FrissitArKijelzest();
+        }
+
+        private void dTPTavozas_ValueChanged(object sender, EventArgs e)
+        {
+            FrissitArKijelzest();
         }
     }
 }

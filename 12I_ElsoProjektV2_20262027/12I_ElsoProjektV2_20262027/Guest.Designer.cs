@@ -46,6 +46,7 @@
             this.btnVendegHozzaadas = new System.Windows.Forms.Button();
             this.panel1 = new System.Windows.Forms.Panel();
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
+            this.btnMerzokKiuritese = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
@@ -216,7 +217,7 @@
             this.btnVisszaAFooldalra.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.btnVisszaAFooldalra.Font = new System.Drawing.Font("Arial", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
             this.btnVisszaAFooldalra.ForeColor = System.Drawing.Color.Yellow;
-            this.btnVisszaAFooldalra.Location = new System.Drawing.Point(637, 437);
+            this.btnVisszaAFooldalra.Location = new System.Drawing.Point(637, 479);
             this.btnVisszaAFooldalra.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.btnVisszaAFooldalra.Name = "btnVisszaAFooldalra";
             this.btnVisszaAFooldalra.Size = new System.Drawing.Size(282, 35);
@@ -261,12 +262,28 @@
             this.flowLayoutPanel1.Size = new System.Drawing.Size(8, 8);
             this.flowLayoutPanel1.TabIndex = 17;
             // 
+            // btnMerzokKiuritese
+            // 
+            this.btnMerzokKiuritese.BackColor = System.Drawing.Color.Aqua;
+            this.btnMerzokKiuritese.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
+            this.btnMerzokKiuritese.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.btnMerzokKiuritese.ForeColor = System.Drawing.Color.Black;
+            this.btnMerzokKiuritese.Location = new System.Drawing.Point(638, 438);
+            this.btnMerzokKiuritese.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
+            this.btnMerzokKiuritese.Name = "btnMerzokKiuritese";
+            this.btnMerzokKiuritese.Size = new System.Drawing.Size(282, 35);
+            this.btnMerzokKiuritese.TabIndex = 49;
+            this.btnMerzokKiuritese.Text = "Mezők Kiürítése és Visszaállítása";
+            this.btnMerzokKiuritese.UseVisualStyleBackColor = false;
+            this.btnMerzokKiuritese.Click += new System.EventHandler(this.btnMerzokKiuritese_Click);
+            // 
             // Guest
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 14F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Green;
-            this.ClientSize = new System.Drawing.Size(933, 485);
+            this.ClientSize = new System.Drawing.Size(933, 525);
+            this.Controls.Add(this.btnMerzokKiuritese);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.btnVendegHozzaadas);
             this.Controls.Add(this.btnVisszaAFooldalra);
@@ -313,5 +330,6 @@
         private System.Windows.Forms.Button btnVendegHozzaadas;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.FlowLayoutPanel flowLayoutPanel1;
+        private System.Windows.Forms.Button btnMerzokKiuritese;
     }
 }

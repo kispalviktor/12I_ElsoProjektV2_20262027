@@ -56,7 +56,7 @@ namespace _12I_ElsoProjektV2_20262027
 
         private void Mentes()
         {
-            StreamWriter sw = new StreamWriter("Guest.csv");
+            StreamWriter sw = new StreamWriter("Guest.csv", false, Encoding.UTF8);
 
             sw.WriteLine("id;nev;telefonszam;email");
 
@@ -85,7 +85,7 @@ namespace _12I_ElsoProjektV2_20262027
             BindingList<Guests> talalatok = new BindingList<Guests>();
             foreach (Guests v in guests)
             {
-                if (txtbxKereses.Text == v.nev || txtbxKereses.Text == v.telefon || txtbxKereses.Text == v.email)
+                if (v.nev.Contains(txtbxKereses.Text) || v.telefon.Contains(txtbxKereses.Text) || v.email.Contains(txtbxKereses.Text))
                 {
                     talalatok.Add(v);
                 }
@@ -123,7 +123,7 @@ namespace _12I_ElsoProjektV2_20262027
                 v.telefon = txtbxTelefon.Text;
                 v.email = txtbxEmail.Text;
                 guests.Add(v);
-                StreamWriter sw = new StreamWriter("vendegek.csv", true);
+                StreamWriter sw = new StreamWriter("vendegek.csv", false, Encoding.UTF8);
                 sw.WriteLine(v.ToString());
                 sw.Close();
 
@@ -158,7 +158,7 @@ namespace _12I_ElsoProjektV2_20262027
         {
             if (dataGridView1.CurrentRow == null)
             {
-                MessageBox.Show("Válasszon ki egy szobát.");
+                MessageBox.Show("Válasszon ki egy vendéget.");
                 return;
             }
 
@@ -209,6 +209,13 @@ namespace _12I_ElsoProjektV2_20262027
         private void txtbxKereses_TextChanged(object sender, EventArgs e)
         {
 
+        }
+
+        private void btnMerzokKiuritese_Click(object sender, EventArgs e)
+        {
+            txtbxNev.Text = "";
+            txtbxTelefon.Text = "";
+            txtbxEmail.Text = "";
         }
     }
 }
